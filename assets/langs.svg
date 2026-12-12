@@ -9,32 +9,32 @@
 <rect x="0.75" y="0.75" width="848.5" height="148.5" rx="18" fill="url(#card-grad)" stroke="#9955e7" stroke-opacity="0.4" stroke-width="1.5"/>
 <text x="40" y="38" font-size="22" fill="#c9a8ff">Languages</text>
 <g clip-path="url(#langs-bar-clip)">
-<rect x="40.0" y="52.0" width="250.0" height="22.0" fill="#9955e7">
-  <animate attributeName="width" from="0" to="250.0" dur="0.8s" fill="freeze"/>
+<rect x="40.0" y="52.0" width="249.6" height="22.0" fill="#9955e7">
+  <animate attributeName="width" from="0" to="249.6" dur="0.8s" fill="freeze"/>
 </rect>
-<rect x="290.0" y="52.0" width="111.9" height="22.0" fill="#c9a8ff">
-  <animate attributeName="width" from="0" to="111.9" dur="0.8s" fill="freeze"/>
+<rect x="289.6" y="52.0" width="111.7" height="22.0" fill="#c9a8ff">
+  <animate attributeName="width" from="0" to="111.7" dur="0.8s" fill="freeze"/>
 </rect>
-<rect x="401.9" y="52.0" width="97.2" height="22.0" fill="#7c3aed">
-  <animate attributeName="width" from="0" to="97.2" dur="0.8s" fill="freeze"/>
+<rect x="401.3" y="52.0" width="97.0" height="22.0" fill="#7c3aed">
+  <animate attributeName="width" from="0" to="97.0" dur="0.8s" fill="freeze"/>
 </rect>
-<rect x="499.1" y="52.0" width="77.1" height="22.0" fill="#e879f9">
-  <animate attributeName="width" from="0" to="77.1" dur="0.8s" fill="freeze"/>
+<rect x="498.3" y="52.0" width="77.0" height="22.0" fill="#e879f9">
+  <animate attributeName="width" from="0" to="77.0" dur="0.8s" fill="freeze"/>
 </rect>
-<rect x="576.2" y="52.0" width="62.5" height="22.0" fill="#8b5cf6">
-  <animate attributeName="width" from="0" to="62.5" dur="0.8s" fill="freeze"/>
+<rect x="575.3" y="52.0" width="63.7" height="22.0" fill="#8b5cf6">
+  <animate attributeName="width" from="0" to="63.7" dur="0.8s" fill="freeze"/>
 </rect>
-<rect x="638.7" y="52.0" width="37.9" height="22.0" fill="#d946ef">
+<rect x="639.0" y="52.0" width="37.9" height="22.0" fill="#d946ef">
   <animate attributeName="width" from="0" to="37.9" dur="0.8s" fill="freeze"/>
 </rect>
-<rect x="676.6" y="52.0" width="133.4" height="22.0" fill="#581c87">
-  <animate attributeName="width" from="0" to="133.4" dur="0.8s" fill="freeze"/>
+<rect x="676.9" y="52.0" width="133.1" height="22.0" fill="#581c87">
+  <animate attributeName="width" from="0" to="133.1" dur="0.8s" fill="freeze"/>
 </rect>
 </g>
 <g>
 <g>
 <circle cx="46.0" cy="99.0" r="5" fill="#9955e7"/>
-<text x="58.0" y="104.0" font-size="14"><tspan fill="#efe4ff">Swift</tspan> <tspan fill="#7a5fb0">32.5%</tspan></text>
+<text x="58.0" y="104.0" font-size="14"><tspan fill="#efe4ff">Swift</tspan> <tspan fill="#7a5fb0">32.4%</tspan></text>
 </g>
 <g>
 <circle cx="238.5" cy="99.0" r="5" fill="#c9a8ff"/>
@@ -50,7 +50,7 @@
 </g>
 <g>
 <circle cx="46.0" cy="123.0" r="5" fill="#8b5cf6"/>
-<text x="58.0" y="128.0" font-size="14"><tspan fill="#efe4ff">Python</tspan> <tspan fill="#7a5fb0">8.1%</tspan></text>
+<text x="58.0" y="128.0" font-size="14"><tspan fill="#efe4ff">Python</tspan> <tspan fill="#7a5fb0">8.3%</tspan></text>
 </g>
 <g>
 <circle cx="238.5" cy="123.0" r="5" fill="#d946ef"/>
