@@ -1280,7 +1280,6 @@
 <polygon points="35.0,250.0 47.0,250.0 51.2,246.5 39.2,246.5" fill="#4b2a8a" fill-opacity="0.35"/>
 </g>
 <text x="41.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Dec</text>
-<text x="83.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Jan</text>
 <text x="139.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Feb</text>
 <text x="195.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Mar</text>
 <text x="251.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Apr</text>
@@ -1289,7 +1288,7 @@
 <text x="433.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Jul</text>
 <text x="503.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Aug</text>
 <text x="559.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Sep</text>
-<text x="629.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Oct</text>
+<text x="615.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Oct</text>
 <text x="685.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Nov</text>
 <text x="741.0" y="282" font-size="12" fill="#7a5fb0" text-anchor="middle">Dec</text>
 </svg>
